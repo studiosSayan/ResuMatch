@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ResuMatch 🚀
 
-## Getting Started
+**The Intelligent Job Search Companion**
 
-First, run the development server:
+ResuMatch is a modern, AI-powered platform that bridges the gap between finding a job and applying for it. It aggregates remote job listings and features a powerful **Optimization Workbench** powered by **Google Gemma 3**, allowing you to instantly tailor your LaTeX resume for specific roles.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+![ResuMatch Banner](https://cdn.discordapp.com/attachments/931437740472533032/1463519660438982848/lwknLEE.png?ex=69722065&is=6970cee5&hm=be485e05bb265cf7309155acd28e33603b83a6214e8242704875d2b03a6ac60e&s)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ✨ Key Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **🔍 Aggregated Job Search**: Real-time job feed from Himalayas, Remotive, WeWorkRemotely, and more.
+- **🧠 AI-Powered Workbench**: Select any job and use **Google Gemma 3 (27B)** to rewrite your LaTeX resume automatically.
+- **📱 Fully Responsive**: sleek, mobile-first design with collapsible filters and persistent search.
+- **⚡ High Performance**: Built with Next.js 14, Server-Side Rendering (SSR), and advanced caching.
+- **🔒 Secure**: Integrated Firebase Authentication for user sessions.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🛠️ Tech Stack
 
-## Learn More
+- **Framework**: [Next.js 15](https://nextjs.org/) (App Router)
+- **AI Model**: [Google Gemma 3](https://ai.google.dev/gemma) (via Google AI SDK)
+- **Auth**: [Firebase Authentication](https://firebase.google.com/)
+- **Styling**: Tailwind CSS v4
+- **Icons**: Lucide React
+- **Deployment**: Vercel
 
-To learn more about Next.js, take a look at the following resources:
+## 🚀 Getting Started
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1.  **Clone the repository**:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+    ```bash
+    git clone https://github.com/studiosSayan/ResuMatch.git
+    cd ResuMatch
+    ```
 
-## Deploy on Vercel
+2.  **Install dependencies**:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+    ```bash
+    npm install
+    ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+3.  **Configure Environment**:
+    Create a `.env.local` file in the root directory and add your keys:
+
+    ```bash
+    GOOGLE_API_KEY=your_gemini_api_key
+    NEXT_PUBLIC_FIREBASE_API_KEY=your_firebase_key
+    # ... (Add other Firebase config keys)
+    ```
+
+4.  **Run Locally**:
+    ```bash
+    npm run dev
+    ```
+    Open [http://localhost:3000](http://localhost:3000) to see the app.
+
+## 🏆 Hackathon Submission
+
+This project was built for the [Hackathon Name]. It demonstrates the power of **Gemma 3** in practical, real-world workflows.
+
+## 📄 License
+
+MIT
